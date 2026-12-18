@@ -60,6 +60,10 @@ scope. Possible topics include:
 - Cryptography and key management.
 - Vulnerability management and security testing.
 
+The group can use the [Business Continuity and Recovery Plan template](../business-continuity-plan.md)
+to record service priorities, recovery decisions, and each student's layer-specific
+continuity responsibilities.
+
 ## AWS IAM Policy Simulator
 
 Use the AWS IAM Policy Simulator for supported policy scenarios that are available

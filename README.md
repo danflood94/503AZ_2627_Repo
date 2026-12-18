@@ -44,6 +44,18 @@ and [Statement of Applicability (SoA)](docs/statement-of-applicability.md) as
 separate project records. Replace examples, make applicability decisions, and
 merge each component owner's final risks and control evidence before submission.
 
+## Group Framework Working Documents
+
+Complete these shared working documents as a group. In each, every student should
+record their assigned component/layer contribution, configuration or process
+references, and evidence. Add rows when the team has more contributors or tasks.
+
+- [Framework Scope](docs/framework-scope.md)
+- [General Security Objectives](docs/general-security-objectives.md)
+- [Risk Treatment Plan](docs/treatment-plan.md)
+- [Business Continuity and Recovery Plan](docs/business-continuity-plan.md)
+- [Configuration Document and Artifact Register](docs/configuration-document.md)
+
 ## Assessment Alignment
 
 The assessment weights are Phase 1 **50%**, Phase 2 group presentation **30%**, and
