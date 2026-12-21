@@ -67,6 +67,28 @@ the section as needed; ensure every layer and component has an owner.
 
 ## Group Review Record
 
+Each group member records their review separately.
+
+### Group member 1 — [Student name]
+
+| Reviewer | Review date | Decision / changes required | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 2 — [Student name]
+
+| Reviewer | Review date | Decision / changes required | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 3 — [Student name]
+
+| Reviewer | Review date | Decision / changes required | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 4 — [Student name]
+
 | Reviewer | Review date | Decision / changes required | Approval status |
 |---|---|---|---|
 | To be assigned | To be completed | To be completed | To be completed |

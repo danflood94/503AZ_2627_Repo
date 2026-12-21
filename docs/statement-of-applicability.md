@@ -20,12 +20,37 @@ technical AWS/IAM controls. Review the full Annex A catalogue and add, remove, o
 justify controls for the agreed scope; do not treat these examples as a checklist
 of all applicable controls.
 
-## SoA Register
+## SoA Working Tables
+
+Each group member maintains their own table below and edits only that table.
+Assign each Annex A control to one member before recording it so the same control
+does not receive conflicting applicability decisions. Discuss cross-component
+effects as a group and reference other components' evidence where relevant.
+Together, the four tables form the working SoA.
+
+### Group member 1 — [Student name / component]
 
 | ISO/IEC 27001:2022 Annex A control | Applicable? (Yes/No/To assess) | Justification / scope | Implementation status | Owner | Policy/configuration reference | Evidence reference |
 |---|---|---|---|---|---|---|
 | A.5.15 Access control [EXAMPLE - ADAPT] | To assess | Example: determine whether access to in-scope resources needs formal authorization; write the scope-specific rationale | To assess | Group policy lead / relevant component owner | `policies/examples/access-control-policy.md`; applicable IAM/resource policy | Access review or supported policy-test evidence |
+
+### Group member 2 — [Student name / component]
+
+| ISO/IEC 27001:2022 Annex A control | Applicable? (Yes/No/To assess) | Justification / scope | Implementation status | Owner | Policy/configuration reference | Evidence reference |
+|---|---|---|---|---|---|---|
 | A.6.3 Information security awareness, education and training [EXAMPLE - ADAPT] | To assess | Example: determine who needs security awareness and how the requirement applies to the project | To assess | Group policy lead | `policies/examples/security-awareness-training-policy.md` | Sanitized or synthetic completion evidence |
+
+### Group member 3 — [Student name / component]
+
+| ISO/IEC 27001:2022 Annex A control | Applicable? (Yes/No/To assess) | Justification / scope | Implementation status | Owner | Policy/configuration reference | Evidence reference |
+|---|---|---|---|---|---|---|
+| To be completed | To assess | To be completed | To assess | To be assigned | To be identified | To be identified |
+
+### Group member 4 — [Student name / component]
+
+| ISO/IEC 27001:2022 Annex A control | Applicable? (Yes/No/To assess) | Justification / scope | Implementation status | Owner | Policy/configuration reference | Evidence reference |
+|---|---|---|---|---|---|---|
+| To be completed | To assess | To be completed | To assess | To be assigned | To be identified | To be identified |
 
 ## Required Organizational Policy Artifacts
 

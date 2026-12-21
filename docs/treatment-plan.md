@@ -6,10 +6,32 @@ recording validation evidence and residual risk.
 
 ## Treatment Decisions and Actions
 
+Each group member should record actions for their assigned risks in their own
+table. Coordinate treatment choices with the group and reference the corresponding
+ATV entry and SoA control.
+
+### Group member 1 — [Student name / component]
+
 | Risk ID / ATV reference | Asset / service | Treatment decision | Planned control or action | Student owner | Assigned component / layer | Priority / due date | Status | Validation method / result | Residual risk / acceptance owner | Evidence reference |
 |---|---|---|---|---|---|---|---|---|---|---|
 | To be completed | To be completed | To be decided | To be completed | To be assigned | To be assigned | To be completed | Not started | To be completed | To be completed | To be identified |
+
+### Group member 2 — [Student name / component]
+
+| Risk ID / ATV reference | Asset / service | Treatment decision | Planned control or action | Student owner | Assigned component / layer | Priority / due date | Status | Validation method / result | Residual risk / acceptance owner | Evidence reference |
+|---|---|---|---|---|---|---|---|---|---|---|
 | To be completed | To be completed | To be decided | To be completed | To be assigned | To be assigned | To be completed | Not started | To be completed | To be completed | To be identified |
+
+### Group member 3 — [Student name / component]
+
+| Risk ID / ATV reference | Asset / service | Treatment decision | Planned control or action | Student owner | Assigned component / layer | Priority / due date | Status | Validation method / result | Residual risk / acceptance owner | Evidence reference |
+|---|---|---|---|---|---|---|---|---|---|---|
+| To be completed | To be completed | To be decided | To be completed | To be assigned | To be assigned | To be completed | Not started | To be completed | To be completed | To be identified |
+
+### Group member 4 — [Student name / component]
+
+| Risk ID / ATV reference | Asset / service | Treatment decision | Planned control or action | Student owner | Assigned component / layer | Priority / due date | Status | Validation method / result | Residual risk / acceptance owner | Evidence reference |
+|---|---|---|---|---|---|---|---|---|---|---|
 | To be completed | To be completed | To be decided | To be completed | To be assigned | To be assigned | To be completed | Not started | To be completed | To be completed | To be identified |
 
 For each action, explain why the treatment is appropriate, identify dependencies
@@ -59,6 +81,28 @@ layer. Complete a separate section for each student and copy the section as need
 - **Verification method and evidence:** To be completed
 
 ## Group Review
+
+Each member records their review of the treatment plan separately.
+
+### Group member 1 — [Student name]
+
+| Reviewer / approver | Review date | Open decisions or actions | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 2 — [Student name]
+
+| Reviewer / approver | Review date | Open decisions or actions | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 3 — [Student name]
+
+| Reviewer / approver | Review date | Open decisions or actions | Approval status |
+|---|---|---|---|
+| To be assigned | To be completed | To be completed | To be completed |
+
+### Group member 4 — [Student name]
 
 | Reviewer / approver | Review date | Open decisions or actions | Approval status |
 |---|---|---|---|

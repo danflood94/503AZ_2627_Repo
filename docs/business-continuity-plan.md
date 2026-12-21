@@ -6,9 +6,31 @@ prompts below are not pre-approved recovery commitments.
 
 ## Critical Services and Recovery Priorities
 
+Each group member should record the services and assets relevant to their assigned
+component in their own table. Agree priorities and recovery targets with the group.
+
+### Group member 1 — [Student name / component]
+
 | Service / asset | Business or project impact if unavailable | Priority | Maximum tolerable disruption | Recovery time objective (RTO) | Recovery point objective (RPO) | Dependencies |
 |---|---|---|---|---|---|---|
 | To be identified | To be assessed | To be decided | To be decided | To be decided | To be decided | To be identified |
+
+### Group member 2 — [Student name / component]
+
+| Service / asset | Business or project impact if unavailable | Priority | Maximum tolerable disruption | Recovery time objective (RTO) | Recovery point objective (RPO) | Dependencies |
+|---|---|---|---|---|---|---|
+| To be identified | To be assessed | To be decided | To be decided | To be decided | To be decided | To be identified |
+
+### Group member 3 — [Student name / component]
+
+| Service / asset | Business or project impact if unavailable | Priority | Maximum tolerable disruption | Recovery time objective (RTO) | Recovery point objective (RPO) | Dependencies |
+|---|---|---|---|---|---|---|
+| To be identified | To be assessed | To be decided | To be decided | To be decided | To be decided | To be identified |
+
+### Group member 4 — [Student name / component]
+
+| Service / asset | Business or project impact if unavailable | Priority | Maximum tolerable disruption | Recovery time objective (RTO) | Recovery point objective (RPO) | Dependencies |
+|---|---|---|---|---|---|---|
 | To be identified | To be assessed | To be decided | To be decided | To be decided | To be decided | To be identified |
 
 ## Response and Recovery
@@ -69,6 +91,29 @@ the section as needed.
 - **Evidence reference:** To be identified
 
 ## Exercise and Review Record
+
+Each member records exercises or reviews they led or participated in their own
+table. Coordinate group-wide findings and actions during review.
+
+### Group member 1 — [Student name]
+
+| Exercise / review date | Participants | Scenario or review scope | Result and gaps | Actions / owner | Evidence reference |
+|---|---|---|---|---|---|
+| To be completed | To be assigned | To be completed | To be completed | To be completed | To be identified |
+
+### Group member 2 — [Student name]
+
+| Exercise / review date | Participants | Scenario or review scope | Result and gaps | Actions / owner | Evidence reference |
+|---|---|---|---|---|---|
+| To be completed | To be assigned | To be completed | To be completed | To be completed | To be identified |
+
+### Group member 3 — [Student name]
+
+| Exercise / review date | Participants | Scenario or review scope | Result and gaps | Actions / owner | Evidence reference |
+|---|---|---|---|---|---|
+| To be completed | To be assigned | To be completed | To be completed | To be completed | To be identified |
+
+### Group member 4 — [Student name]
 
 | Exercise / review date | Participants | Scenario or review scope | Result and gaps | Actions / owner | Evidence reference |
 |---|---|---|---|---|---|
